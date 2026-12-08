@@ -1,4 +1,5 @@
 name: Health
+# (Touched once so GitHub registers this fork's workflows.)
 
 # Checks the deployed demo every day. While anything fails, one issue labeled demo-health stays
 # open and gets each new report; it closes once everything passes again.

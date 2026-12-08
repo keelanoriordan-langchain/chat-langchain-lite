@@ -1,4 +1,5 @@
 name: Teardown
+# (Touched once so GitHub registers this fork's workflows.)
 
 # Deletes everything the demo created in the LangSmith workspace, deployments included.
 # The repo, its settings and Pages stay; the run lists what to remove by hand.

@@ -1,4 +1,5 @@
 name: Sync Gateway key
+# (Touched once so GitHub registers this fork's workflows.)
 
 # Copies the LANGSMITH_GATEWAY_API_KEY repo secret into both deployments. Run it after the secret
 # changes. A changed key rebuilds the deployments, so tell the people demoing first.
