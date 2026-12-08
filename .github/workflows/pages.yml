@@ -1,6 +1,7 @@
 name: Pages
 
 # Repo variable changes don't trigger a build: rerun this by hand after setting agent URLs.
+# (Touched once so GitHub registers this fork's workflows.)
 on:
   push:
     branches: [main]
