@@ -1,4 +1,5 @@
 name: Prepare demo
+# (Touched once so GitHub registers this fork's workflows.)
 
 # Seeds the eval dataset, creates the hosted evaluators, triage queue and its custom app, sends realistic traffic
 # to production, and pre-runs the experiments. Safe to re-run: finished work is skipped.
